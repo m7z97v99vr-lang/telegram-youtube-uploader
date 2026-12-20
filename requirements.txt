@@ -1,0 +1,8 @@
+# Official Telegram MTProto client (v1.x line; v2 is a different, unfinished project)
+telethon>=1.36,<2
+# Official Google API client + auth libraries
+google-api-python-client>=2.100,<3
+google-auth>=2.23,<3
+google-auth-httplib2>=0.2,<1
+httplib2>=0.22
+requests>=2.31,<3
