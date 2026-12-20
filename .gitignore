@@ -1,0 +1,44 @@
+# ---- Secrets and sessions: NEVER commit these ----
+*.session
+*.session-journal
+*.sqlite
+*.sqlite3
+.env
+.env.*
+*.env
+client_secret*.json
+client_secrets.json
+credentials*.json
+token*.json
+*.pem
+*.key
+*.p12
+secrets/
+session_string*
+telegram_session*
+
+# ---- Downloaded media / temp files ----
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.ts
+tgyt_*/
+tmp/
+downloads/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# ---- OS / editor ----
+.DS_Store
+.idea/
+.vscode/
+
+# NOTE: data/state.json is intentionally tracked (it only holds public IDs).
