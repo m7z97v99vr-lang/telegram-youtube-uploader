@@ -1,8 +1,34 @@
 {
   "failed": {},
   "heartbeat": "2026-12-21T07:51:58+00:00",
-  "last_seen_id": 6739,
-  "pending": {},
+  "last_seen_id": 6744,
+  "pending": {
+    "6740": {
+      "attempts": 0,
+      "document_id": 5857168839971709929,
+      "first_seen": "2026-12-21T18:11:01+00:00"
+    },
+    "6741": {
+      "attempts": 0,
+      "document_id": 5857168839971709930,
+      "first_seen": "2026-12-21T18:11:01+00:00"
+    },
+    "6742": {
+      "attempts": 0,
+      "document_id": 5857168839971709931,
+      "first_seen": "2026-12-21T18:11:01+00:00"
+    },
+    "6743": {
+      "attempts": 0,
+      "document_id": 5857168839971709932,
+      "first_seen": "2026-12-21T18:11:01+00:00"
+    },
+    "6744": {
+      "attempts": 0,
+      "document_id": 5857168839971709933,
+      "first_seen": "2026-12-21T18:11:01+00:00"
+    }
+  },
   "telegram_channel": "Alharam29",
   "uploaded": {
     "6738": {
