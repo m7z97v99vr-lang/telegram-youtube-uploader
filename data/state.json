@@ -2,14 +2,14 @@
   "failed": {},
   "heartbeat": "2026-12-21T07:51:58+00:00",
   "last_seen_id": 6739,
-  "pending": {
+  "pending": {},
+  "telegram_channel": "Alharam29",
+  "uploaded": {
     "6738": {
-      "attempts": 0,
       "document_id": 5857168839971709599,
-      "first_seen": "2026-12-21T11:26:32+00:00"
+      "uploaded_at": "2026-12-21T11:29:27+00:00",
+      "youtube_id": "NgWM3BjENP0"
     }
   },
-  "telegram_channel": "Alharam29",
-  "uploaded": {},
   "version": 1
 }
