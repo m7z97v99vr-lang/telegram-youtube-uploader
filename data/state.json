@@ -3,11 +3,6 @@
   "heartbeat": "2026-12-21T07:51:58+00:00",
   "last_seen_id": 6744,
   "pending": {
-    "6743": {
-      "attempts": 0,
-      "document_id": 5857168839971709932,
-      "first_seen": "2026-12-21T18:11:01+00:00"
-    },
     "6744": {
       "attempts": 0,
       "document_id": 5857168839971709933,
@@ -35,6 +30,11 @@
       "document_id": 5857168839971709931,
       "uploaded_at": "2026-12-21T18:16:21+00:00",
       "youtube_id": "M7ozG1hRKkk"
+    },
+    "6743": {
+      "document_id": 5857168839971709932,
+      "uploaded_at": "2026-12-21T18:18:52+00:00",
+      "youtube_id": "3Ppyi1Wb6Dc"
     }
   },
   "version": 1
