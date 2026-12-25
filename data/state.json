@@ -2,13 +2,7 @@
   "failed": {},
   "heartbeat": "2026-12-21T07:51:58+00:00",
   "last_seen_id": 6778,
-  "pending": {
-    "6778": {
-      "attempts": 0,
-      "document_id": 5857168839971709954,
-      "first_seen": "2026-12-25T19:02:02+00:00"
-    }
-  },
+  "pending": {},
   "telegram_channel": "Alharam29",
   "uploaded": {
     "6738": {
@@ -155,6 +149,11 @@
       "document_id": 5857168839971709953,
       "uploaded_at": "2026-12-25T19:06:54+00:00",
       "youtube_id": "g3a7MZHTnLQ"
+    },
+    "6778": {
+      "document_id": 5857168839971709954,
+      "uploaded_at": "2026-12-25T19:08:08+00:00",
+      "youtube_id": "8gnOAdXj-Ds"
     }
   },
   "version": 1
