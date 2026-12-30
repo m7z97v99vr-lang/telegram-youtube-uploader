@@ -1,8 +1,14 @@
 {
   "failed": {},
   "heartbeat": "2026-12-21T07:51:58+00:00",
-  "last_seen_id": 6784,
-  "pending": {},
+  "last_seen_id": 6785,
+  "pending": {
+    "6785": {
+      "attempts": 0,
+      "document_id": 5884177892136460308,
+      "first_seen": "2026-12-30T10:07:56+00:00"
+    }
+  },
   "telegram_channel": "Alharam29",
   "uploaded": {
     "6738": {
